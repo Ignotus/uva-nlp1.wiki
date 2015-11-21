@@ -25,7 +25,6 @@ My proposal:
 
 ### Slides
 * [R. Socher, CS224d/Deep NLP - Recurrent Neural Network](https://cs224d.stanford.edu/lectures/CS224d-Lecture7.pdf)
-
 * [T. Mikolov (2012), Statistical Language Models Based on Neural Networks](http://www.fit.vutbr.cz/~imikolov/rnnlm/google.pdf)
 
 ### Videos
