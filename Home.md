@@ -1,6 +1,12 @@
 ### Data (~1 billion words, preprocessed)
 http://www.statmt.org/lm-benchmark/1-billion-word-language-modeling-benchmark-r13output.tar.gz
 
+Note: we will use subsets of this dataset for our project, as the full 1B words will be too much for us to handle.
+My proposal: 
+* small(1M, i.e. 0.1% of the dataset)
+* medium(10M, i.e. 1.0% of the dataset) 
+* large(100M), i.e., 10% of the dataset)
+
 # References
 ## RNN
 ### Papers
