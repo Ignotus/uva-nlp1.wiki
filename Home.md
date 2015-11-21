@@ -1,5 +1,7 @@
-# References
+### Data (~1 billion words, preprocessed)
+http://www.statmt.org/lm-benchmark/1-billion-word-language-modeling-benchmark-r13output.tar.gz
 
+# References
 ## RNN
 ### Papers
 * [R. Pascanu et al. (2013), How to construct Deep Recurrent Neural Network](http://arxiv.org/abs/1312.6026)
