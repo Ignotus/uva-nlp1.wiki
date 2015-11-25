@@ -23,6 +23,8 @@ My proposal:
 * [Christopher Olah (2015), Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Denny Britz (2015), Recurrent Neural Network Tutorial, Part 4 – Implementing a GRU/LSTM RNN with Python and Theano](http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/)
 
+* [ReLU](https://www.quora.com/What-is-special-about-rectifier-neural-units-used-in-NN-learning)
+
 ### Slides
 * [R. Socher, CS224d/Deep NLP - Recurrent Neural Network](https://cs224d.stanford.edu/lectures/CS224d-Lecture7.pdf)
 * [T. Mikolov (2012), Statistical Language Models Based on Neural Networks](http://www.fit.vutbr.cz/~imikolov/rnnlm/google.pdf)
